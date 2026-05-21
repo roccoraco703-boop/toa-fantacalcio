@@ -1,0 +1,11 @@
+<?php
+
+use Modules\Core\Services\SettingService;
+
+if (!function_exists('setting')) {
+
+    function setting(string $key, mixed $default = null): mixed
+    {
+        return SettingService::get($key, $default);
+    }
+}
