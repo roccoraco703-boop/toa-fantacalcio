@@ -138,3 +138,9 @@ writable/session/
 writable/uploads/
 writable/migrate_output.txt
 
+#-------------------------
+# External release & site dirs
+#-------------------------
+toa-releases/
+toa-site/
+
